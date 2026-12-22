@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><base href="../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>風之旅團｜雲海之丘</title><link rel="stylesheet" href="v02/style.css"></head>
+<body class="loading"><div id="wait">雲霧正在散開…</div>
+<div id="world"><canvas id="map" aria-label="雲海之丘六角地圖，拖曳移動，滾輪縮放"></canvas><div id="marks"></div></div>
+<div id="ui">
+<div id="top"><button class="plaque date" id="date" onclick="dayPanel()"></button>
+<button id="resources" class="plaque" onclick="inventory()"></button>
+<div class="tools"><button id="sound" class="medal" aria-label="音樂" title="開啟音樂" onclick="music()">♫</button>
+<button class="medal" aria-label="風景模式" title="風景模式" onclick="quiet(true)"><svg viewBox="0 0 24 24"><path d="M3 8V3H8M16 3H21V8M21 16V21H16M8 21H3V16M5 16L10 10L14 15L17 12L20 16"/></svg></button>
+<button class="medal" aria-label="設定" title="設定" onclick="settings()">⚙</button></div></div>
+<button id="task" class="plaque" onclick="goals()"></button>
+<div id="zooms" class="plaque"><button onclick="zoom(1.24)" aria-label="放大">＋</button><button onclick="zoom(1/1.24)" aria-label="縮小">−</button><button onclick="fit()" aria-label="全圖" title="全圖">⛶</button><button onclick="focusTile('0,0',true)" aria-label="回出生地" title="回出生地">⌂</button></div>
+<div id="dock"></div>
+<button id="night" class="plaque" onclick="dayPanel()">☾　紮營休息</button>
+<div id="guide"></div></div>
+<button id="return" class="medal" onclick="quiet(false)" title="返回遊戲" hidden>⛶</button>
+<div id="notice" role="status"></div>
+<dialog id="panel"></dialog><audio id="song" src="assets/audio/breeze.mp3" loop preload="none"></audio>
+<script src="assets/js/loader.js"></script><script src="assets/js/icons.js"></script><script src="v02/logic.js"></script><script src="v02/map.js"></script><script src="v02/ui.js"></script>
+</body></html>
